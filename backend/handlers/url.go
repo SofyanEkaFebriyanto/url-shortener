@@ -118,7 +118,7 @@ func CreateURL(c *gin.Context) {
 	})
 }
 
-func listURLs(c *gin.Context) {
+func ListURLs(c *gin.Context) {
 	userID := c.MustGet("user_id").(uint)
 	cfg := config.Load()
 

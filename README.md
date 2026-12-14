@@ -2086,3 +2086,15 @@ Yang diubah dari versi awal, beserta alasannya. Stack tetap Go + React.
 - Tambahan kecil: endpoint `/health`, `.gitignore` backend/frontend, `ListURLs` diurutkan terbaru dulu, dan contoh curl untuk shorten, redirect, dan health check.
 
 *Dibuat untuk persiapan PKL November 2026 — Good luck.*
+
+## Contributing
+
+Contributions are welcome — please read [CONTRIBUTING.md](CONTRIBUTING.md) and our [Code of Conduct](CODE_OF_CONDUCT.md). Questions and ideas: [GitHub Discussions](https://github.com/SofyanEkaFebriyanto/url-shortener/discussions).
+
+## Security
+
+Please report vulnerabilities privately — see [SECURITY.md](SECURITY.md).
+
+## License
+
+MIT — see [LICENSE](LICENSE).
